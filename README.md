@@ -40,6 +40,8 @@ So the real cost is review time, not tokens.
 | [Metrics](docs/metrics.md) | North star, input and guardrail metrics, event spec |
 | [Decision log](docs/decision-log.md) | Six decisions, each with its options and trade-offs |
 
+Top trade-offs at a glance: [docs/decisions.md](docs/decisions.md).
+
 Run the cost model with `python3 model/cost_model.py` (Python 3, no dependencies).
 
 ## Licence
